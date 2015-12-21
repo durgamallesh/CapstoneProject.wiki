@@ -2,9 +2,11 @@
 
 
 # **# What’s Cooking**
-### Prepared for: Foundations of DataScience, Capstone Project
-### Prepared by: Durgamallesh Sunkara
-### December 20, 2015
+_**Prepared for: Foundations of DataScience, Capstone Project**_
+
+_**Prepared by: Durgamallesh Sunkara**_
+
+_**December 20, 2015**_
 
 
 
